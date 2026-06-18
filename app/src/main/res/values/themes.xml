@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Quiz1" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/indigo_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/rose_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <!-- Background colors. -->
+        <item name="android:windowBackground">@color/bg_light</item>
+    </style>
+
+    <style name="Theme.Quiz1" parent="Base.Theme.Quiz1" />
+</resources>

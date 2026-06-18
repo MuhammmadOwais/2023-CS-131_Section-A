@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Smart Event Manager</string>
+    <string-array name="event_types">
+        <item>Select Event Type</item>
+        <item>Seminar</item>
+        <item>Workshop</item>
+        <item>Conference</item>
+        <item>Webinar</item>
+        <item>Cultural Event</item>
+    </string-array>
+</resources>

@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Background Circle -->
+    <path
+        android:pathData="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.2"/>
+    <!-- Calendar Plate -->
+    <path
+        android:pathData="M19,4h-1V2h-2v2H8V2H6v2H5C3.89,4 3.01,4.9 3.01,6L3,20a2,2 0 0,0 2,2h14a2,2 0 0,0 2,-2V6a2,2 0 0,0 -2,-2zm0,16H5V9h14v11zm-12,-9h5v5H7v-5z"
+        android:fillColor="#FFFFFF"/>
+    <!-- Star/Check/Accent inside plate -->
+    <path
+        android:pathData="M14,14l1.5,-1.5L18,15l-4,4 -2,-2 1.5,-1.5"
+        android:fillColor="#EC4899"/>
+</vector>
